@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EDP Restaurant — Alta Cocina Dominicana</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-left">
+      <a class="nav-logo" href="#">EDP Restaurant</a>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#historia">Historia</a></li>
+      <li><a href="#menu">Menú</a></li>
+      <li><a href="#experiencia">Experiencia</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+    <button class="nav-hamburger" aria-label="Menú">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <p class="hero-tag reveal">Alta Cocina Dominicana</p>
+      <h1 class="hero-title reveal">Sabor de aquí,<br><em>técnica de otro nivel.</em></h1>
+      <p class="hero-desc reveal">Reinterpretamos la cocina dominicana con ingredientes locales, técnica contemporánea y una obsesión por el detalle.</p>
+      <div class="hero-actions reveal">
+        <a class="btn-primary" href="#menu">Explorar menú</a>
+        <a class="btn-outline" href="#contacto">Información</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <div class="intro-strip">
+    <p>"La cocina dominicana merece su lugar en la mesa del mundo."</p>
+  </div>
+
+  <!-- HISTORIA -->
+  <section id="historia" class="historia">
+    <div class="historia-content">
+      <p class="eyebrow reveal">Nuestra historia</p>
+      <h2 class="title-l reveal">Nacimos del sabor<br><em>de aquí.</em></h2>
+      <p class="reveal">EDP Restaurant nació en 2018 con una obsesión simple: demostrar que la cocina dominicana puede ocupar el mismo espacio que cualquier gran gastronomía del mundo. Sin complejos. Sin disculpas.</p>
+      <p class="reveal">Cada plato es una reinterpretación de lo que crecimos comiendo — el sancocho de los domingos, el pescado frito de la costa, el mangú de madrugada — elevado con técnica y los mejores ingredientes locales.</p>
+      <div class="stats reveal">
+        <div><span class="stat-n">6+</span><span class="stat-l">Años</span></div>
+        <div><span class="stat-n">40+</span><span class="stat-l">Platos</span></div>
+        <div><span class="stat-n">12k+</span><span class="stat-l">Comensales</span></div>
+      </div>
+    </div>
+    <div class="historia-images">
+      <div class="historia-img" style="background-image: url('assets/cocinando\ 1.jpg');"></div>
+      <div class="historia-img" style="background-image: url('assets/cocinando\ 2.avif');"></div>
+    </div>
+  </section>
+
+  <!-- MENÚ -->
+  <section id="menu" class="menu">
+    <div class="section-header reveal">
+      <p class="eyebrow">Explorar</p>
+      <h2 class="title-l">Nuestro <em>Menú</em></h2>
+    </div>
+    
+    <div class="menu-cats reveal">
+      <button class="menu-cat activo">Todo</button>
+      <button class="menu-cat">Entradas</button>
+      <button class="menu-cat">Principales</button>
+      <button class="menu-cat">Postres</button>
+    </div>
+    
+    <div class="menu-grid">
+      <div class="menu-card reveal"
+        data-nombre="Sancocho de Mariscos" 
+        data-cat="Principal" 
+        data-precio="RD$1,850"
+        data-desc="Nuestro plato más emblemático. Langosta, camarones y pulpo en caldo tradicional dominicano con yuca, ñame y plátano verde. Cocinado a fuego lento por 4 horas."
+        data-ing="Langosta local, camarones del Caribe, pulpo, yuca, ñame, plátano verde, cilantro, ají cubanela"
+        data-img="assets/Receta De Sancocho De Mariscos.jpg" 
+        data-badge="Firma del chef">
+        <div class="mc-img-wrap">
+          <img class="mc-img" src="assets/Receta De Sancocho De Mariscos.jpg" alt="Sancocho de Mariscos">
+          <span class="mc-badge">Firma del chef</span>
+        </div>
+        <div class="mc-body">
+          <p class="mc-cat">Principal</p>
+          <p class="mc-name">Sancocho de Mariscos</p>
+          <p class="mc-desc">Langosta, camarones y pulpo en caldo tradicional con yuca y plátano.</p>
+          <div class="mc-footer">
+            <span class="mc-price">RD$1,850</span>
+            <span class="mc-cta">Ver detalles</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card reveal"
+        data-nombre="Mangú Reimaginado" 
+        data-cat="Entrada" 
+        data-precio="RD$650"
+        data-desc="Una reinterpretación elegante del clásico dominicano. Espuma de plátano verde, cebolla caramelizada al vino tinto y queso de mano artesanal del Cibao."
+        data-ing="Plátano verde, cebolla morada, vino tinto, queso de mano artesanal, aceite de oliva extra virgen"
+        data-img="assets/MANGU.jpeg" 
+        data-badge="Popular">
+        <div class="mc-img-wrap">
+          <img class="mc-img" src="assets/MANGU.jpeg" alt="Mangú Reimaginado">
+          <span class="mc-badge">Popular</span>
+        </div>
+        <div class="mc-body">
+          <p class="mc-cat">Entrada</p>
+          <p class="mc-name">Mangú Reimaginado</p>
+          <p class="mc-desc">Espuma de plátano verde, cebolla caramelizada y queso de mano artesanal.</p>
+          <div class="mc-footer">
+            <span class="mc-price">RD$650</span>
+            <span class="mc-cta">Ver detalles</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card reveal"
+        data-nombre="Pargo a la Criolla" 
+        data-cat="Principal" 
+        data-precio="RD$1,200"
+        data-desc="Pargo entero frito a la perfección con salsa criolla de tomate fresco, ají cubanela y cilantro. Servido con tostones crujientes y arroz blanco de grano largo."
+        data-ing="Pargo fresco, tomate, ají cubanela, cilantro, ajo, limón, aceite de palma, plátano verde"
+        data-img="assets/pargo.jpg">
+        <div class="mc-img-wrap">
+          <img class="mc-img" src="assets/pargo.jpg" alt="Pargo a la Criolla">
+        </div>
+        <div class="mc-body">
+          <p class="mc-cat">Principal</p>
+          <p class="mc-name">Pargo a la Criolla</p>
+          <p class="mc-desc">Pargo frito con salsa criolla, tostones y arroz blanco.</p>
+          <div class="mc-footer">
+            <span class="mc-price">RD$1,200</span>
+            <span class="mc-cta">Ver detalles</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card reveal"
+        data-nombre="Tostones con Dip de Aguacate" 
+        data-cat="Entrada" 
+        data-precio="RD$480"
+        data-desc="Toston es dobles crujientes con crema de aguacate Hass, limón amarillo, ají caballero y sal de mar. Para compartir."
+        data-ing="Plátano verde, aguacate Hass, limón amarillo, ají caballero, sal de mar, aceite de coco"
+        data-img="assets/tostones.jpeg" 
+        data-badge="Nuevo">
+        <div class="mc-img-wrap">
+          <img class="mc-img" src="assets/tostones.jpeg" alt="Tostones con Dip de Aguacate">
+          <span class="mc-badge">Nuevo</span>
+        </div>
+        <div class="mc-body">
+          <p class="mc-cat">Entrada</p>
+          <p class="mc-name">Tostones con Dip de Aguacate</p>
+          <p class="mc-desc">Tostones crujientes con crema de aguacate y ají caballero.</p>
+          <div class="mc-footer">
+            <span class="mc-price">RD$480</span>
+            <span class="mc-cta">Ver detalles</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card reveal"
+        data-nombre="Habichuelas con Dulce" 
+        data-cat="Postre" 
+        data-precio="RD$420"
+        data-desc="Versión gourmet del postre más querido de la Semana Santa dominicana. Crema de habichuelas rojas con leche de coco, batata y pasas, coronada con espuma de leche evaporada."
+        data-ing="Habichuelas rojas, leche de coco, batata, pasas, canela, clavo, azúcar mascabado"
+        data-img="assets/habichuelas.jpg" 
+        data-badge="Temporada">
+        <div class="mc-img-wrap">
+          <img class="mc-img" src="assets/habichuelas.jpg" alt="Habichuelas con Dulce">
+          <span class="mc-badge">Temporada</span>
+        </div>
+        <div class="mc-body">
+          <p class="mc-cat">Postre</p>
+          <p class="mc-name">Habichuelas con Dulce</p>
+          <p class="mc-desc">Versión gourmet con leche de coco, batata y espuma de leche evaporada.</p>
+          <div class="mc-footer">
+            <span class="mc-price">RD$420</span>
+            <span class="mc-cta">Ver detalles</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card reveal"
+        data-nombre="Chivo Guisado de Montaña" 
+        data-cat="Principal" 
+        data-precio="RD$1,450"
+        data-desc="Chivo criollo traído de las montañas del Cibao, guisado lentamente por 6 horas con especias locales, orégano dominicano y ají gustoso. Servido con arroz moro de gandules y aguacate."
+        data-ing="Chivo criollo del Cibao, orégano dominicano, ají gustoso, tomillo, ajo, cebolla, arroz, gandules"
+        data-img="assets/chivo guisado.webp">
+        <div class="mc-img-wrap">
+          <img class="mc-img" src="assets/chivo guisado.webp" alt="Chivo Guisado de Montaña">
+        </div>
+        <div class="mc-body">
+          <p class="mc-cat">Principal</p>
+          <p class="mc-name">Chivo Guisado de Montaña</p>
+          <p class="mc-desc">Chivo criollo guisado lentamente con arroz moro y aguacate.</p>
+          <div class="mc-footer">
+            <span class="mc-price">RD$1,450</span>
+            <span class="mc-cta">Ver detalles</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODAL PLATO -->
+  <div id="pm" class="pm-overlay">
+    <div class="pm-box">
+      <button class="pm-close" id="pm-close">×</button>
+      <img id="pm-img" src="a" alt="" class="pm-img">
+      <div class="pm-body">
+        <p class="pm-cat" id="pm-cat">—</p>
+        <h3 class="pm-nombre" id="pm-nombre">—</h3>
+        <p class="pm-precio" id="pm-precio">—</p>
+        <p class="pm-desc" id="pm-desc">—</p>
+        <p class="pm-ing" id="pm-ing">—</p>
+               <a id="pm-order-btn" 
+   class="pm-order-btn" 
+   target="_blank">
+   Ordenar por WhatsApp
+</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- EXPERIENCIA -->
+  <section id="experiencia" class="experiencia">
+    <div class="section-header reveal">
+      <p class="eyebrow">Por qué elegirnos</p>
+      <h2 class="title-l">La <em>experiencia</em> completa</h2>
+    </div>
+    <div class="exp-grid">
+      <div class="exp-item reveal">
+        <div class="exp-num">01</div>
+        <h3 class="exp-title">Ambiente íntimo</h3>
+        <p class="exp-desc">Solo 12 mesas. Cada visita es personalizada, sin prisa y sin ruido. Reserva con anticipación.</p>
+      </div>
+      <div class="exp-item reveal">
+        <div class="exp-num">02</div>
+        <h3 class="exp-title">Ingredientes locales</h3>
+        <p class="exp-desc">Trabajamos directamente con agricultores y pescadores dominicanos. Frescura garantizada cada día.</p>
+      </div>
+      <div class="exp-item reveal">
+        <div class="exp-num">03</div>
+        <h3 class="exp-title">Maridaje artesanal</h3>
+        <p class="exp-desc">Cócteles y vinos seleccionados para complementar cada plato. Pregunta al sommelier.</p>
+      </div>
+    </div>
+  </section>
+
+<!-- CONTACTO -->
+<section id="contacto" class="contacto">
+
+  <!-- MAPA -->
+  <div class="c-map">
+    <iframe 
+      src="https://www.google.com/maps?q=Av.+Abraham+Lincoln+456,+Santo+Domingo&output=embed"
+      width="100%" 
+      height="100%" 
+      style="border:0;" 
+      allowfullscreen="" 
+      loading="lazy">
+    </iframe>
+  </div>
+
+  <!-- INFO -->
+  <div class="c-right">
+    <p class="eyebrow reveal">Información</p>
+    <h2 class="title-l reveal">Encuéntranos <em>aquí</em></h2>
+    <p class="reveal">Reserva tu mesa contactándonos directamente por WhatsApp.</p>
+    <div class="c-info reveal">
+      <div class="ci">
+        <span class="ci-l">Ubicación</span>
+        <span class="ci-v">Av. Abraham Lincoln 456<br>Piantini, Santo Domingo</span>
+      </div>
+      <div class="ci">
+        <span class="ci-l">Horario</span>
+        <span class="ci-v">Lun – Sáb · 12:00 PM – 11:00 PM</span>
+      </div>
+      <div class="ci">
+        <span class="ci-l">Teléfono</span>
+        <span class="ci-v">+1 (809) 123-4567</span>
+      </div>
+      <div class="ci">
+        <span class="ci-l">Instagram</span>
+        <span class="ci-v">@edprestaurant</span>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+  <!-- FOOTER -->
+  <footer>
+    <span class="f-logo">EDP Restaurant</span>
+    <span class="f-copy">
+      © 2026 Todos los derechos reservados · 
+      <a href="https://www.instagram.com/edp.web/" target="_blank">EDP.web</a>
+    </span>
+  </footer>
+
+  <!-- BOTÓN FLOTANTE WHATSAPP -->
+  <a href="https://wa.me/18091234567?text=Hola,%20quisiera%20reservar%20una%20mesa%20en%20EDP%20Restaurant" 
+     class="whatsapp-float" 
+     target="_blank" 
+     aria-label="Contactar por WhatsApp">
+    <svg viewBox="0 0 24 24">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+<script src="script.js"></script>
+</body>
+</html>
